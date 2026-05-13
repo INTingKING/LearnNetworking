@@ -1,0 +1,218 @@
+[
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DPRODUCTION_BUILD=0 -DRESOURCES_PATH=\\\"C:/Users/xenbo/Desktop/ASP/LearnNetworking/resources/\\\" -D_CRT_SECURE_NO_WARNINGS -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\src\\networking -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\src\\platform -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\rlimgui /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MTd /arch:AVX2 /FoCMakeFiles\\networking.dir\\src\\networking\\networkingMain.cpp.obj /FdCMakeFiles\\networking.dir\\ /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\src\\networking\\networkingMain.cpp",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/src/networking/networkingMain.cpp",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/CMakeFiles/networking.dir/src/networking/networkingMain.cpp.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -DPRODUCTION_BUILD=0 -DRESOURCES_PATH=\\\"C:/Users/xenbo/Desktop/ASP/LearnNetworking/resources/\\\" -D_CRT_SECURE_NO_WARNINGS -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\src\\networking -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\src\\platform -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\rlimgui /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MTd /arch:AVX2 /FoCMakeFiles\\networking.dir\\src\\platform\\main.cpp.obj /FdCMakeFiles\\networking.dir\\ /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\src\\platform\\main.cpp",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/src/platform/main.cpp",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/CMakeFiles/networking.dir/src/platform/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -external:IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -external:W0 /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /Fothirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\rcore.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\raylib.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\rcore.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/rcore.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/CMakeFiles/raylib.dir/rcore.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -external:IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -external:W0 /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /Fothirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\rmodels.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\raylib.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\rmodels.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/rmodels.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/CMakeFiles/raylib.dir/rmodels.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -external:IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -external:W0 /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /Fothirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\rshapes.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\raylib.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\rshapes.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/rshapes.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/CMakeFiles/raylib.dir/rshapes.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -external:IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -external:W0 /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /Fothirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\rtext.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\raylib.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\rtext.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/rtext.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/CMakeFiles/raylib.dir/rtext.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -external:IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -external:W0 /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /Fothirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\rtextures.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\raylib.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\rtextures.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/rtextures.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/CMakeFiles/raylib.dir/rtextures.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -external:IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -external:W0 /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /Fothirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\utils.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\raylib.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\utils.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/utils.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/CMakeFiles/raylib.dir/utils.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -D_CRT_SECURE_NO_WARNINGS -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -external:IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -external:W0 /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /Fothirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\raudio.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\CMakeFiles\\raylib.dir\\raylib.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\raudio.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/raudio.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/CMakeFiles/raylib.dir/raudio.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\context.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\context.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/context.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/context.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\init.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\init.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/init.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/init.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\input.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\input.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/input.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/input.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\monitor.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\monitor.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/monitor.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\platform.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\platform.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/platform.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/platform.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\vulkan.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\vulkan.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/vulkan.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\window.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\window.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/window.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/window.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\egl_context.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\egl_context.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/egl_context.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\osmesa_context.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\osmesa_context.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/osmesa_context.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_init.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\null_init.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/null_init.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_init.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_monitor.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\null_monitor.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/null_monitor.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_monitor.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_window.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\null_window.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/null_window.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_window.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\null_joystick.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\null_joystick.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/null_joystick.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/null_joystick.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_module.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\win32_module.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/win32_module.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_module.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_time.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\win32_time.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/win32_time.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_thread.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\win32_thread.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/win32_thread.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_init.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\win32_init.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/win32_init.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_joystick.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\win32_joystick.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/win32_joystick.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_monitor.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\win32_monitor.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/win32_monitor.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\win32_window.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\win32_window.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/win32_window.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo -DUNICODE -D_CRT_SECURE_NO_WARNINGS -D_GLFW_WIN32 -D_UNICODE -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\build\\thirdparty\\raylib-5.0\\raylib\\external\\glfw\\src /DWIN32 /D_WINDOWS /Zi /Ob0 /Od /RTC1 -MTd /arch:AVX2 /W3 /Fothirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\wgl_context.c.obj /Fdthirdparty\\raylib-5.0\\raylib\\external\\glfw\\src\\CMakeFiles\\glfw.dir\\glfw.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\src\\wgl_context.c",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/raylib-5.0/src/external/glfw/src/wgl_context.c",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/raylib-5.0/raylib/external/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MTd /arch:AVX2 /Fothirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui\\imgui.cpp.obj /Fdthirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui\\imgui.cpp",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/imgui-docking/imgui/imgui.cpp",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/imgui-docking/CMakeFiles/imgui.dir/imgui/imgui.cpp.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MTd /arch:AVX2 /Fothirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui\\imgui_demo.cpp.obj /Fdthirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui\\imgui_demo.cpp",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/imgui-docking/imgui/imgui_demo.cpp",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/imgui-docking/CMakeFiles/imgui.dir/imgui/imgui_demo.cpp.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MTd /arch:AVX2 /Fothirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui\\imgui_draw.cpp.obj /Fdthirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui\\imgui_draw.cpp",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/imgui-docking/imgui/imgui_draw.cpp",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/imgui-docking/CMakeFiles/imgui.dir/imgui/imgui_draw.cpp.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MTd /arch:AVX2 /Fothirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui\\imgui_tables.cpp.obj /Fdthirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui\\imgui_tables.cpp",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/imgui-docking/imgui/imgui_tables.cpp",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/imgui-docking/CMakeFiles/imgui.dir/imgui/imgui_tables.cpp.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MTd /arch:AVX2 /Fothirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui\\imgui_widgets.cpp.obj /Fdthirdparty\\imgui-docking\\CMakeFiles\\imgui.dir\\imgui.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui\\imgui_widgets.cpp",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/imgui-docking/imgui/imgui_widgets.cpp",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/imgui-docking/CMakeFiles/imgui.dir/imgui/imgui_widgets.cpp.obj"
+},
+{
+  "directory": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build",
+  "command": "C:\\PROGRA~1\\MICROS~1\\18\\COMMUN~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -DGRAPHICS_API_OPENGL_33 -DPLATFORM_DESKTOP -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\rlimgui -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\imgui-docking\\imgui -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src -IC:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\raylib-5.0\\src\\external\\glfw\\include /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MTd /arch:AVX2 /Fothirdparty\\rlimgui\\CMakeFiles\\rlimgui.dir\\rlImGui.cpp.obj /Fdthirdparty\\rlimgui\\CMakeFiles\\rlimgui.dir\\rlimgui.pdb /FS -c C:\\Users\\xenbo\\Desktop\\ASP\\LearnNetworking\\thirdparty\\rlimgui\\rlImGui.cpp",
+  "file": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/thirdparty/rlimgui/rlImGui.cpp",
+  "output": "C:/Users/xenbo/Desktop/ASP/LearnNetworking/build/thirdparty/rlimgui/CMakeFiles/rlimgui.dir/rlImGui.cpp.obj"
+}
+]
