@@ -8,12 +8,10 @@
 
 #include "networkingMain.h"
 
-#include <vector>
 #include <string>
 #include <cstring>
 #include <cstdio>
 
-#define WIN32_LEAN_AND_MEAN
 #include <WinSock2.h>
 #include <ws2tcpip.h>
 #pragma comment(lib, "ws2_32.lib")
